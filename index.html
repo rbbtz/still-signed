@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Still Signed</title>
+<meta name="description" content="Follows a picture through each copy and shows where its signature, credit and AI label were lost.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32'/%3E%3Cpath d='M4 8h24v16H4z' fill='%23fff'/%3E%3Cpath d='M7 25L25 6M8 7l18 18' stroke='%23ff4b2b' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<header>
+  <p class="name">Still Signed</p>
+  <h1 id="headline">Reading the pictures.</h1>
+  <p id="sub"></p>
+</header>
+<main>
+  <section class="sheet" aria-label="Each copy in order, and what it still carries">
+    <div class="film" id="film"></div>
+    <p class="key"><span class="kept"><i></i>Still there</span><span class="changed"><i></i>Changed or broken</span><span class="lost"><i></i>Gone</span></p>
+  </section>
+  <section class="drop" id="drop">
+    <h2>Follow your own picture</h2>
+    <div><p>Choose the original first, then each copy in the order it was made: from your library, your website, a partner, a download. JPEG, PNG, WebP, AVIF, HEIC and MP4. Files are read in your browser and never uploaded.</p>
+    <p class="acts"><label class="btn">Choose the files<input type="file" id="file" multiple accept="image/jpeg,image/png,image/webp,image/avif,image/heic,video/mp4,.heic,.avif"></label> <button type="button" id="reset" hidden>Go back to the sample</button></p>
+    <p id="error" role="alert"></p></div>
+  </section>
+  <section>
+    <h2 id="onehead"></h2>
+    <div id="one"></div>
+  </section>
+  <section>
+    <h2>Note to whoever broke it</h2>
+    <div><pre id="note"></pre><p class="acts"><button type="button" id="copy">Copy the note</button> <span id="copied" role="status"></span></p></div>
+  </section>
+  <section>
+    <h2>What it checks</h2>
+    <div><p>A Content Credential is a signed record inside the file. Three things are tested here: each statement still matches its fingerprint, the signature covers those statements, and the picture is the one that was signed. It does not check whether the signer is someone you should trust. A missing record proves nothing about a picture. Most files have never had one.</p></div>
+  </section>
+  <footer>
+    <p>Sample picture: Vincent van Gogh, <a href="https://www.metmuseum.org/art/collection/search/436535">Wheat Field with Cypresses</a>, 1889. Photograph from The Metropolitan Museum of Art's open access collection. I signed this copy with a public test certificate and made the three later copies to show common ways records are lost. The museum did not sign or alter them.</p>
+    <p>An independent portfolio project by <a href="https://github.com/rbbtz">Rob Betz</a>.</p>
+  </footer>
+</main>
+<script src="data/sample.js"></script>
+<script src="src/read.js"></script>
+<script src="src/app.js"></script>
+</body>
+</html>

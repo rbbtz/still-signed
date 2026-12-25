@@ -4,7 +4,7 @@
 
 **[Open the live demo](https://rbbtz.github.io/still-signed/)**
 
-![A black contact sheet of four copies of a painting, marked by hand where the record was lost](docs/screenshot.png)
+![A dark contact sheet of four copies of a painting, marked by hand where the record was lost](docs/screenshot.png)
 
 The painting is Wheat Field with Cypresses by Vincent van Gogh, 1889, from The Met's open access collection. I signed this copy with a public test certificate. The museum did not sign or alter it.
 
@@ -43,6 +43,8 @@ I wrote the reader from the published format, with no outside code. It gave the 
 ## Why it looks this way
 
 It is a photographer's contact sheet marked in grease pencil. Editors used that sheet to follow a picture from the shoot to the page, which is the job here.
+
+The colors come from one set in _A Dictionary of Color Combinations_, which Sanzo Wada began in the 1930s. Every project of mine uses the same set.
 
 ## Limits
 
